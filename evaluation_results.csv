@@ -1,0 +1,118 @@
+id,type,question,expected_answer,Baseline_Chunk800_answer,Baseline_Chunk800_pages,Baseline_Chunk800_time_sec,Baseline_Chunk800_ram_mb,Exp_Chunk400_answer,Exp_Chunk400_pages,Exp_Chunk400_time_sec,Exp_Chunk400_ram_mb
+1,Easy,What is the total number of credits proposed for the four-year B.Tech/B.E. program in AI & DS?,163 credits,163,"[15, 15, 25]",5.9,165.06,163,"[15, 15, 15, 17]",2.47,181.17
+2,Easy,How many credits are allocated to Program Core Courses (Branch specific) in the overall credit breakup?,54 credits,54,"[15, 18, 19]",2.1,165.13,54,"[15, 15, 17, 15]",2.48,181.18
+3,Easy,What is the duration of the mandatory Student Induction Program at the beginning of the first year?,Three weeks,Three-week duration,"[20, 147, 20]",3.17,165.13,Three-week duration,"[20, 147, 20, 147]",2.19,181.19
+4,Easy,Who are the two working group committee members listed for preparing this Model Curriculum?,"Prof. Rajat Moona (Director, IIT Bhilai) and Prof. Uday B. Desai (Director, IIT Hyderabad)",The two working group committee members listed for preparing this Model Curriculum are Prof. Rajat Moona of IIT Bihali and Prof. Uday B. Desai of IIT Hyderabad.,"[9, 7, 5]",3.68,165.16,Prof. Rajat Moona and Prof. Uday B. Desai,"[7, 9, 7, 7]",2.35,181.2
+5,Easy,What is the course code and credit value for Introduction to Artificial Intelligence in Semester IV?,"Course Code: PC202, Credits: 3","The course code for Introduction to Artificial Intelligence in Semester IV is PC202, and the credit value is 3 (L: 3, T: 0, P: 0).","[92, 16, 15]",4.23,165.17,"The course code for Introduction to Artificial Intelligence in Semester IV is PC202, and the credit value is 3 (L: 3, T: 0, P: 0).","[92, 15, 95, 49]",3.76,181.2
+6,Easy,Which programming language is taught in ES102 Programming for Problem Solving?,C programming language,C programming language is taught in ES102 Programming for Problem Solving.,"[57, 60, 85]",3.29,165.19,The programming language taught in ES102 Programming for Problem Solving is not specified in the provided document.,"[57, 58, 25, 79]",3.08,181.2
+7,Easy,What is the minimum percentage of marks required individually in internal assessment and end semester exams to pass a course?,40% marks,The minimum percentage of marks required individually in internal assessment and end semester exams to pass a course is 40%.,"[21, 21, 72]",3.87,165.2,The minimum percentage of marks required individually in internal assessment and end semester exams to pass a course is 40%.,"[21, 21, 72, 21]",2.84,181.21
+8,Easy,How many credits are assigned to Project - II (EEC402) in Semester VIII?,7 credits (7.5 credits in the detailed course header),7,"[19, 19, 18]",2.44,165.21,7,"[125, 27, 18, 19]",2.63,181.22
+9,Easy,Which course in Semester V has the course code PC305 and how many credits does it carry?,"Applied AI, carrying 4.5 credits","The course in Semester V with the course code PC305 is Applied AI, and it carries 4 credits.","[18, 114, 26]",3.34,165.23,"The course in Semester V with the course code PC305 is Applied AI, and it carries 4.5 credits.","[114, 19, 26, 104]",3.96,181.23
+10,Easy,What are the three mandatory non-credit Audit Courses listed in the curriculum?,"AU101 Sports and Yoga, AU202 Environmental Science, and AU301 Indian Constitution","The three mandatory non-credit Audit Courses listed in the curriculum are:
+
+1. AU101: Sports and Yoga
+2. AU202: Environmental Science
+3. AU301: Indian Constitution","[20, 26, 18]",4.5,165.3,"The three mandatory non-credit Audit Courses listed in the curriculum are:
+
+1. AU101: Sports and Yoga
+2. AU202: Environmental Science
+3. HS104: Engineering Graphics & Design","[20, 25, 15, 26]",4.04,181.23
+11,Hard,Compare the internal assessment and end semester exam weightage between Theory Courses and Practical Courses.,"For Theory Courses, internal assessment is 40% and End Semester Exam is 60%. For Practical Courses, internal assessment is 60% and End Semester Exam is 40%.","The internal assessment weightage for Theory Courses is 40%, and for Practical Courses, it is 60%. The end semester exam weightage for Theory Courses is 60%, and for Practical Courses, it is 40%.","[21, 21, 20]",2.39,165.31,The internal assessment weightage is 40% for Theory Courses and 60% for Practical Courses. The end semester exam weightage is 60% for Theory Courses and 40% for Practical Courses.,"[21, 21, 21, 98]",2.82,181.25
+12,Hard,"How are credits defined in terms of weekly Lecture (L), Tutorial (T), and Practical (P) hours?","1 Hr Lecture = 1 Credit, 1 Hr Tutorial = 1 Credit, 1 Hr Practical = 0.5 Credit (or 2 Hrs Practical = 1 Credit).","Credits are defined as follows in terms of weekly Lecture (L), Tutorial (T), and Practical (P) hours:
+
+- 1 Hr. Lecture (L) per week = 1 Credit
+- 1 Hr. Tutorial (T) per week = 1 Credit
+- 1 Hr. Practical (P) per week = 0.5 Credit
+- 2 Hours Practical (P) per week = 1 Credit","[65, 18, 15]",5.74,165.31,"Credits are defined in terms of weekly Lecture (L), Tutorial (T), and Practical (P) hours as follows:
+
+- 1 Hr. Lecture (L) per week = 1 Credit
+- 1 Hr. Tutorial (T) per week = 1 Credit
+- 1 Hr. Practical (P) per week = 0.5 Credit
+- 2 Hours Practical (P) per week = 1 Credit","[15, 15, 27, 72]",5.97,181.33
+13,Hard,What are the five options students can choose from for BS101 Physics-I in Semester I?,"Introduction to Electromagnetic Theory, Introduction to Mechanics, Quantum Mechanics for Engineers, Astronomy and Astrophysics, and Oscillation, Waves and Optics.","i. Introduction to Electromagnetic Theory  
+ii. Introduction to Mechanics  
+iii. Quantum Mechanics for Engineers  
+iv. Astronomy and Astrophysics  
+v. Oscillation, Waves and Optics","[31, 53, 35]",4.31,165.32,i. Introduction to Electromagnetic Theory,"[31, 17, 15, 20]",2.21,181.34
+14,Hard,List all courses offered in Semester IV along with their course codes and total semester credits.,"AU202 Environmental Science (0), PC202 Introduction to Artificial Intelligence (3), PC204 Statistical Analysis and Computing (4), PC206 Introduction to Data Analytics and Visualization (4), PC208 Machine Learning (3), PC210 Architectures for Management of Large Datasets (3), HS202 Engineering Economics (2), and EEC202 Independent Project (1.5). Total = 20.5 credits.","The courses offered in Semester IV are:
+
+1. PC306 Computer Networks (Course Code: PC306)
+   - Credits: 4
+
+Total Semester Credits: 4","[18, 16, 18]",4.63,165.33,"### Answer:
+In Semester IV, the courses offered are:
+
+1. **XXNNN Open Elective - II**  
+   - Course Title: Open Elective  
+   - Credits: 3  
+   - Semester: VI  
+   - Credits: 3
+
+2. **XXNNN Open Elective - III**  
+   - Course Title: Open Elective  
+   - Credits: 3  
+   - Semester: VII  
+   - Credits: 3
+
+3. **XXNNN Open Elective - IV**  
+   - Course Title: Open Elective  
+   - Credits: 3  
+   - Semester: VII  
+   - Credits: 3
+
+4. **XXNNN Open Elective - V**  
+   - Course Title: Open Elective  
+   - Credits: 3  
+   - Semester: VIII  
+   - Credits: 3
+
+### Total Credits for Semester IV:
+- Total Credits: 15","[18, 18, 11, 19]",10.44,181.34
+15,Hard,What specific restrictions apply to choosing Professional Elective III and Professional Elective IV in Semester VII?,"Professional Elective III must be at least one out of Computer Vision and Image Processing, NLP, or Speech Processing; Professional Elective IV must be at least one out of GA, HMM, ANN, or SVM.","The specific restrictions for choosing Professional Elective III and Professional Elective IV in Semester VII are as follows:
+
+- Professional Elective III: 3 credits, 0 lectures, 0 tutorials, 0 practicals, 3 V, 4.5 total credits
+- Professional Elective IV: 3 credits, 0 lectures, 0 tutorials, 0 practicals, 3 VI, 3 total credits
+
+These courses are open elective options provided by the respective universities, and students can opt for them as ""OPEN ELECTIVE"" as per the provided information.","[121, 18, 18]",7.06,165.27,"The specific restrictions for choosing Professional Elective III and Professional Elective IV in Semester VII are as follows:
+
+- Professional Elective III: This course is only available in Semester VII.
+- Professional Elective IV: This course is also only available in Semester VII.
+
+Therefore, to choose these courses, the student must be enrolled in Semester VII.","[18, 121, 121, 18]",4.28,181.48
+16,Hard,"Compare the total credits of Semester I, Semester II, and Semester III.","Semester I has 18.5 credits, Semester II has 23.5 credits, and Semester III has 27.5 credits.","Total Credits for Semester I: 3
+Total Credits for Semester II: 3
+Total Credits for Semester III: 7","[18, 16, 19]",1.9,165.27,"To compare the total credits of Semester I, Semester II, and Semester III, we need to add the credits for each semester from the provided data:
+
+- Semester I: 126 + 143 = 269 credits
+- Semester II: 125 + 154 = 279 credits
+- Semester III: 118 + 121 = 239 credits
+
+Therefore, the total credits for each semester are:
+- Semester I: 269 credits
+- Semester II: 279 credits
+- Semester III: 239 credits","[11, 15, 19, 18]",7.86,181.49
+17,Hard,What is the faculty mentor to newly admitted student ratio recommended for UHV Faculty during the Student Induction Program?,"1:20 (1 faculty mentor per 20 newly admitted students), plus 1 senior student buddy per 5 students.",1:20,"[154, 153, 152]",3.02,165.28,1 faculty per 20 newly admitted students,"[153, 154, 147, 152]",2.24,181.49
+18,Hard,Which big data frameworks and platforms are covered in PC210 Architecture for Management of Large Datasets?,"MapReduce, Apache Hadoop, Spark, Storm, Giraph, Hive, and NoSQL databases.","Apache Hadoop, Spark, Storm, Giraph, and Hive are covered in PC210 Architecture for Management of Large Datasets.","[96, 97, 96]",3.79,165.29,"Apache Hadoop, Spark, Storm, Giraph, and Hive.","[97, 96, 96, 18]",2.75,181.49
+19,Hard,How many hours are allocated to SIP Module 1 (Universal Human Values I) and SIP Module 2 (Physical Health) in the 3-week induction program?,"SIP Module 1 (UHV I) is allocated 22 hours, and SIP Module 2 (Physical Health and Related Activities) is allocated 51 hours.",The context does not provide specific hours allocated to SIP Module 1 (Universal Human Values I) and SIP Module 2 (Physical Health) in the 3-week induction program.,"[152, 147, 152]",4.34,165.35,22 hours and 51 hours,"[151, 150, 147, 151]",2.47,181.49
+20,Hard,"What are the mandatory industrial visit, winter workshop, and expert lecture requirements specified in Section E?","One industrial visit every semester per branch, a one-week workshop during winter break after the 5th semester, and at least one expert lecture per semester by an industry resource person.","The mandatory industrial visit, winter workshop, and expert lecture requirements specified in Section E are as follows:
+
+1. Industrial visit: One industrial visit is mandatory to be arranged every semester for the students of each branch.
+2. Winter workshop: A one-week workshop is mandatory to be conducted during the winter break after the fifth semester on professional/ industry/ entrepreneurial orientation.
+3. Expert lecture: At least one expert lecture is mandatory to be organized per semester for each branch by inviting resource persons from domain-specific industry.","[20, 20, 62]",5.18,165.36,"The mandatory industrial visit, winter workshop, and expert lecture requirements specified in Section E are as follows:
+
+1. Industrial Visit: It is mandatory to arrange one industrial visit every semester for the students of each branch.
+2. Winter Workshop: It is mandatory to conduct a One-week workshop during the winter break after the fifth semester on professional/ industry/ entrepreneurial orientation.
+3. Expert Lecture: It is mandatory to organize at least one expert lecture per semester for each branch by inviting resource persons from domain-specific industry.","[20, 20, 65, 75]",5.73,181.49
+21,Unanswerable,What is the annual tuition fee recommended by AICTE for a B.Tech AI & DS seat in private colleges?,I cannot find the answer to this question in the provided document.,I cannot find the answer to this question in the provided document.,"[5, 7, 3]",2.89,165.36,"The context provided does not contain any information about the annual tuition fee recommended by AICTE for a B.Tech AI & DS seat in private colleges. Therefore, the answer is:
+
+""I cannot find the answer to this question in the provided document.""","[5, 7, 147, 152]",3.85,181.49
+22,Unanswerable,Who is the current Chairman of AICTE in 2026?,I cannot find the answer to this question in the provided document.,I cannot find the answer to this question in the provided document.,"[7, 7, 109]",2.66,165.36,The current Chairman of AICTE in 2026 cannot be determined from the provided information.,"[7, 5, 147, 7]",2.42,181.49
+23,Unanswerable,What was the average placement salary for B.Tech AI & DS graduates across India in 2024?,I cannot find the answer to this question in the provided document.,"The context provided does not contain any information about the average placement salary for B.Tech AI & DS graduates across India in 2024. Therefore, the answer is:
+
+""I cannot find the answer to this question in the provided document.""","[7, 1, 3]",3.72,165.36,I cannot find the answer to this question in the provided document.,"[1, 3, 7, 5]",2.53,181.49
+24,Unanswerable,How many GPU clusters are required by AICTE guidelines for setting up an AI lab?,I cannot find the answer to this question in the provided document.,"The context provided does not contain the specific information about the number of GPU clusters required by AICTE guidelines for setting up an AI lab. Therefore, the answer is:
+
+I cannot find the answer to this question in the provided document.","[5, 154, 96]",3.75,165.36,"The context provided does not contain any information about the number of GPU clusters required by AICTE guidelines for setting up an AI lab. Therefore, the answer is:
+
+I cannot find the answer to this question in the provided document.","[152, 35, 78, 5]",3.77,181.49
+25,Unanswerable,What is the minimum JEE Main percentile required for admission to this program?,I cannot find the answer to this question in the provided document.,The minimum JEE Main percentile required for admission to this program is not specified in the provided document.,"[147, 77, 15]",3.74,165.36,The minimum JEE Main percentile required for admission to this program is not specified in the given context.,"[20, 21, 96, 94]",2.3,181.49
